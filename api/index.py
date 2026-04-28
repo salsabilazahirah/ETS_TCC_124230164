@@ -42,6 +42,10 @@ shoes = [
     }
 ]
 
+@app.get("/")
+def home():
+    return {"message": "Selamat datang di API Sepatu 👟"}
+
 # GET semua sepatu
 @app.get("/shoes")
 def get_all_shoes():
